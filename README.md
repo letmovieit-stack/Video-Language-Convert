@@ -12,7 +12,7 @@ video translation and dubbing tool.
 
 \- Subtitle translation (Argos Translate)
 
-\- AI voice dubbing (Piper TTS)
+\- AI voice dubbing (Piper TTS). Please create a 'voices' folder and copy the piper-voices into this folder. The piper-voices can be downloaded from here https://huggingface.co/rhasspy/piper-voices/tree/main.
 
 \- Replace audio track with FFmpeg
 
