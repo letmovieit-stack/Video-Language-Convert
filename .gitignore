@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.venv
+video_dub/
+
+# Outputs
+outputs/
+temp/
+
+# Models & binaries
+voices/
+piper/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
